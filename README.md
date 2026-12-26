@@ -1,8 +1,8 @@
-Pomodoro Timer
+##Pomodoro Timer
 
 A simple and minimalist Pomodoro timer designed to help students stay focused and manage their study time.
 
-Features
+##Features
 
 - 25-minute focus timer
 - 5-minute short break
@@ -11,7 +11,7 @@ Features
 - Circular progress indicator
 - Minimal cream theme
 
-Technologies
+##Technologies
 
 - HTML5
 - CSS3
@@ -26,7 +26,7 @@ Try the Pomodoro Timer directly in your browser:
 No installation or download required.
 
 
-Future Improvements
+##Future Improvements
 
 - Task management
 - Study statistics
@@ -34,6 +34,6 @@ Future Improvements
 - Sound notifications
 - Dark mode
 
-About
+##About
 
 This project was developed for Hack Club Phantom to improve my web development skills.
