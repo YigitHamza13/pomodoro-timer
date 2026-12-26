@@ -17,7 +17,13 @@ Technologies
 - CSS3
 - JavaScript
 
-How to Use
+## Live Demo
+
+Try the Pomodoro Timer directly in your browser:
+
+[Launch Pomodoro Timer](https://yigithamza13.github.io/pomodoro-timer/)
+
+No installation or download required.
 
 
 Future Improvements
