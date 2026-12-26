@@ -1,39 +1,28 @@
-## Pomodoro Timer
-
-A simple and minimalist Pomodoro timer designed to help students stay focused and manage their study time.
+## POMODORO TIMER
+A Pomodoro website to focus assignment or projects.Its minimal and simple.
 
 ## Features
+You can work 25 minutes with "Odaklanma" mode.
+You can rest 5 minutes with "Kısa Mola" mode.
+You can rest 15 minutes with "Uzun Mola" mode.
+Program have start,pause,reset buttons.
+Program have circular progress bar.
 
-- 25-minute focus timer
-- 5-minute short break
-- 15-minute long break
-- Start, pause and reset controls
-- Circular progress indicator
-- Minimal cream theme
-
-## Technologies
-
-- HTML5
-- CSS3
-- JavaScript
+## Software Languages
+I used HTML,CSS and javaScript to programme this website.
 
 ## Live Demo
-
-Try the Pomodoro Timer directly in your browser:
-
 [Launch Pomodoro Timer](https://yigithamza13.github.io/pomodoro-timer/)
 
-No installation or download required.
+You don't need to install anything.
 
+## In Future
+I think I will add some features:
+-Tasks
+-Statictics
+-Sounds/musics
+-Dark mode
 
-## Future Improvements
-
-- Task management
-- Study statistics
-- Custom timer durations
-- Sound notifications
-- Dark mode
 
 ## About
-
-This project was developed for Hack Club Phantom to improve my web development skills.
+I made this for Hack Club Phantom to improve my website skills
